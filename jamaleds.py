@@ -129,9 +129,9 @@ while True:
   
     # unpack
     if OUTGAUGE_HAS_ID:
-        outgauge_pack = struct.unpack('I3sxH2B7f2I3f15sx15sxi', data)   # no ID set
+        outgauge_pack = struct.unpack('I3sxH2B7f2I3f15sx15sxi', data)
     else:
-        outgauge_pack = struct.unpack('I3sxH2B7f2I3f15sx15sx', data)   # ID set
+        outgauge_pack = struct.unpack('I3sxH2B7f2I3f15sx15sx', data)
     car = outgauge_pack[1]
     rpm = outgauge_pack[6]
     
@@ -165,23 +165,4 @@ while True:
 # end
 wheel.close()
 sock.close()
-
-#     time = outgauge_pack[0]
-#     flags = outgauge_pack[2]
-#     gear = outgauge_pack[3]
-#     speed = outgauge_pack[5]
-#     turbo = outgauge_pack[7]
-#     engtemp = outgauge_pack[8]
-#     fuel = outgauge_pack[9]
-#     oilpressure = outgauge_pack[10]
-#     oiltemp = outgauge_pack[11]
-#     dashlights = outgauge_pack[12]
-#     showlights = outgauge_pack[13]
-#     throttle = outgauge_pack[14]
-#     brake = outgauge_pack[15]
-#     clutch = outgauge_pack[16]
-#     display1 = outgauge_pack[17]
-#     display2 = outgauge_pack[18]
-
-#     ID = outgauge_pack[19]  # OPTIONAL will break unpack if incorrect 
 
